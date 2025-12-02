@@ -1,0 +1,12 @@
+
+.itbody {
+    background-color: white;
+    border:4px solid black;
+    padding: 50px;
+    margin: 100 px;
+}
+.profilepic {
+    width: 80px;
+    alignment-baseline: right
+    ;
+}
